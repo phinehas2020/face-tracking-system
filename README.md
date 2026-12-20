@@ -308,7 +308,7 @@ On Apple M3:
 
 ## License
 
-This project is for demonstration purposes.
+Original source code and documentation are licensed under [MITNC-1.0](LICENSE). Third-party dependencies, code, assets, and bundled YOLO model weights retain their own license terms.
 
 ## Support
 
